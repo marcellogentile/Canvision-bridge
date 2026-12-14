@@ -1,0 +1,9 @@
+{
+  "name": "CANVision bridge",
+  "version": "v1.0.0",
+  "new_install_prompt_erase": false,
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    { "chipFamily": "ESP32-S3", "parts": [ { "path": "canvision-bridge-factory.bin", "offset": 0 } ] }
+  ]
+}
